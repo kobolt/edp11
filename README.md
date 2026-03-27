@@ -30,9 +30,9 @@ PDP-11 emulator experiment.
 How to best run some different software.
 
 ### Links
-* There is a collection of paper tapes at [iamvirtual.ca](https://iamvirtual.ca/collection/systems/mediadoc/mediadoc.html).
+* There is a collection of paper tapes at [iamvirtual.ca](https://iamvirtual.ca/collection/systems/mediadoc/mediadoc.html)
 * M9312 ROM images can be found at [ak6dn.github.io](https://ak6dn.github.io/PDP-11/M9312/)
-* XXDP on RL02 hard disk images can be found at [bitsavers.trailing-edge.com](https://bitsavers.trailing-edge.com/bits/DEC/pdp11/discimages/rl02/).
+* XXDP on RL02 hard disk images can be found at [bitsavers.trailing-edge.com](https://bitsavers.trailing-edge.com/bits/DEC/pdp11/discimages/rl02/)
 * RT-11 v4.0 on RX01 floppy disk images can also be found at [bitsavers.trailing-edge.com](https://bitsavers.trailing-edge.com/bits/DEC/pdp11/rt-11/)
 * Collection of RT-11 games on RL02 hard disk image can be found at [pdp-11.ru](https://pdp-11.ru/mybk/hobot/ukdwk_archive/dwkwebcomplekt/rt11_symbol_games/)
 
@@ -94,4 +94,11 @@ RUN DL0:TETRIS
 * MAINDEC-11-DZRXA-E (RX11 Reliability)
 * MAINDEC-11-DZRXB-E (RX11 Interface)
 * MAINDEC-11-DZVTC-CI (VT52 Acceptance)
+
+## Further information
+Information on my blog:
+* [PDP-11 Emulator](https://kobolt.github.io/article-271.html)
+
+YouTube video:
+* [PDP-11 Emulator for running RT-11 Games](https://www.youtube.com/watch?v=3BK1fnIuhdo)
 
